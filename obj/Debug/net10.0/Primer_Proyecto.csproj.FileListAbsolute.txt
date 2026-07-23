@@ -1,0 +1,14 @@
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\bin\Debug\net10.0\InventarioApp.exe
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\bin\Debug\net10.0\InventarioApp.deps.json
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\bin\Debug\net10.0\InventarioApp.runtimeconfig.json
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\bin\Debug\net10.0\InventarioApp.dll
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\bin\Debug\net10.0\InventarioApp.pdb
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\Primer_Proyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\Primer_Proyecto.AssemblyInfoInputs.cache
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\Primer_Proyecto.AssemblyInfo.cs
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\Primer_Proyecto.csproj.CoreCompileInputs.cache
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\InventarioApp.dll
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\refint\InventarioApp.dll
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\InventarioApp.pdb
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\Primer_Proyecto.genruntimeconfig.cache
+C:\Users\juanc\OneDrive\Documentos\SENA\.NET, C#\Primer_Proyecto\obj\Debug\net10.0\ref\InventarioApp.dll
